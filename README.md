@@ -104,7 +104,7 @@ touch .env
 echo "OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" > .env
 
 # 4. Chạy server FastAPI
-uvicorn main:app --reload
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 Server backend sẽ chạy tại **`http://localhost:8000`**.
@@ -129,6 +129,7 @@ npm run dev
 Để kiểm tra chức năng **Paste CSV URL**, hãy đảm bảo bạn sử dụng định dạng **RAW URL** để tránh lỗi CORS:
 
 **URL SAI:** `https://github.com/danh12004/data/blob/main/samples.csv`
+
 **URL ĐÚNG (RAW):** `https://raw.githubusercontent.com/danh12004/data/main/samples.csv`
 
 -----
