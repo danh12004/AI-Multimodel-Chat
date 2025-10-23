@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+openai               
+python-dotenv
+pydantic
+python-multipart     
+pydantic-settings
+httpx                
+pandas
+matplotlib
+tabulate
